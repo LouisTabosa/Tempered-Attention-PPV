@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code, please cite the article below.
+type: software
+license: MIT
+title: >-
+  Code and data: A tempered log-sum-exp law for peak particle velocity in
+  multi-delay blasts
+repository-code: https://github.com/LouisTabosa/Tempered-Attention-PPV
+authors:
+  - family-names: Tabosa
+    given-names: Louis D. G.
+    email: louis.tabosa@unifesspa.edu.br
+  - family-names: de Figueiredo
+    given-names: José J. S.
+  - family-names: Martins
+    given-names: Saulo S.
+preferred-citation:
+  type: article
+  title: >-
+    A tempered log-sum-exp law for peak particle velocity in multi-delay
+    blasts
+  authors:
+    - family-names: Tabosa
+      given-names: Louis D. G.
+    - family-names: de Figueiredo
+      given-names: José J. S.
+    - family-names: Martins
+      given-names: Saulo S.
+  journal: Bulletin of Engineering Geology and the Environment
+  year: 2026
+  notes: submitted

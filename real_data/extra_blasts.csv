@@ -1,0 +1,9 @@
+event,station,N_holes,W_delay_kg,W_total_kg,hole_diam_mm,burden_m,spacing_m,lithology,D_m,ppv_mm_s,pvs_mm_s,f_peak_comp_Hz
+Event_5,Event_5_st1,185,147.04,27202,114.3,2.46,2.83,structural canga,204.1,9.427,10.073,8.2
+Event_5,Event_5_st2,185,147.04,27202,114.3,2.46,2.83,structural canga,505.3,1.758,2.207,7.9
+Event_5,Event_5_st3,185,147.04,27202,114.3,2.46,2.83,structural canga,742.6,0.749,1.007,5.9
+Event_6,Event_6_st1,991,648.0,487186,250.8,4.52,6.63,structural canga,2063.6,0.9537,1.1948,2.0
+Event_6,Event_6_st2,991,648.0,487186,250.8,4.52,6.63,structural canga,2101.2,1.198,1.3177,2.5
+Event_6,Event_6_st3,991,648.0,487186,250.8,4.52,6.63,structural canga,2139.3,0.9616,1.115,2.4
+Event_6,Event_6_st4,991,648.0,487186,250.8,4.52,6.63,structural canga,2210.7,0.7567,0.96,2.4
+Event_6,Event_6_st5,991,648.0,487186,250.8,4.52,6.63,structural canga,2346.2,0.67,0.807,2.4

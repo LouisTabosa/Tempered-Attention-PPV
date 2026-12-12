@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# quick-look figures written by experiments.py
+fig/
+# local copy of the field-data package
+Waveform-Simulation-PPV*/

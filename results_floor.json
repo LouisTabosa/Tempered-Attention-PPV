@@ -1,0 +1,9 @@
+{
+ "n_blasts": 3000,
+ "R": 200,
+ "bayes_rmse_true": 0.1451320257972022,
+ "bayes_rmse_true_corrected": 0.14476128834238325,
+ "bayes_EF_obs": 1.177622276413597,
+ "mean_within_geometry_sd": 0.146611261131701,
+ "seconds": 1173
+}

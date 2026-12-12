@@ -1,0 +1,282 @@
+{
+ "signature_duration_5_95_s": {
+  "UM10382": 0.87,
+  "UM10389": 0.45,
+  "UM10456": 0.2,
+  "UM10459": 0.2,
+  "UM10460": 0.3
+ },
+ "tau_mean_over_stations": {
+  "identical copies (2-ms scatter)": {
+   "6": 0.123,
+   "15": 0.127,
+   "185": 0.108,
+   "991": 0.09
+  },
+  "cut +1 cycles": {
+   "6": 0.37,
+   "15": 0.339,
+   "185": 0.262,
+   "991": 0.215
+  },
+  "cut +2 cycles": {
+   "6": 0.347,
+   "15": 0.332,
+   "185": 0.252,
+   "991": 0.207
+  }
+ },
+ "tau_range_over_stations": {
+  "identical copies (2-ms scatter)": {
+   "6": [
+    0.052,
+    0.176
+   ],
+   "15": [
+    0.085,
+    0.187
+   ],
+   "185": [
+    0.075,
+    0.141
+   ],
+   "991": [
+    0.064,
+    0.116
+   ]
+  },
+  "cut +1 cycles": {
+   "6": [
+    0.195,
+    0.614
+   ],
+   "15": [
+    0.214,
+    0.514
+   ],
+   "185": [
+    0.181,
+    0.386
+   ],
+   "991": [
+    0.159,
+    0.299
+   ]
+  },
+  "cut +2 cycles": {
+   "6": [
+    0.151,
+    0.593
+   ],
+   "15": [
+    0.157,
+    0.53
+   ],
+   "185": [
+    0.154,
+    0.375
+   ],
+   "991": [
+    0.132,
+    0.3
+   ]
+  }
+ },
+ "pilot_predictor_cut_1": {
+  "EF": 1.26,
+  "RMSE": 0.46,
+  "bias": 0.32
+ },
+ "pilot_predictor_cut_2": {
+  "EF": 1.34,
+  "RMSE": 0.47,
+  "bias": 0.3
+ },
+ "pilot_observed_tau_mean": 0.23,
+ "sweep_median_by_dt": {
+  "2.5": 0.486,
+  "17.5": 0.352,
+  "32.5": 0.313,
+  "47.5": 0.274,
+  "62.5": 0.27,
+  "77.5": 0.225,
+  "92.5": 0.183,
+  "107.5": 0.189
+ },
+ "pilot_u_op_range": [
+  0.029,
+  0.127
+ ],
+ "partial_coherence": {
+  "J0, block": {
+   "6": [
+    0.198,
+    0.153,
+    0.291
+   ],
+   "15": [
+    0.181,
+    0.122,
+    0.274
+   ],
+   "pilot_predictor": {
+    "EF": 1.29,
+    "RMSE": 0.34,
+    "bias": -0.07
+   }
+  },
+  "J0, row": {
+   "6": [
+    0.194,
+    0.142,
+    0.276
+   ],
+   "15": [
+    0.185,
+    0.134,
+    0.267
+   ],
+   "pilot_predictor": {
+    "EF": 1.27,
+    "RMSE": 0.34,
+    "bias": -0.07
+   }
+  },
+  "coherent (same random coda)": {
+   "6": [
+    0.185,
+    0.116,
+    0.263
+   ],
+   "15": [
+    0.173,
+    0.124,
+    0.252
+   ],
+   "pilot_predictor": {
+    "EF": 1.33,
+    "RMSE": 0.35,
+    "bias": -0.1
+   }
+  },
+  "independent (random codas)": {
+   "6": [
+    0.361,
+    0.183,
+    0.613
+   ],
+   "15": [
+    0.345,
+    0.221,
+    0.517
+   ],
+   "pilot_predictor": {
+    "EF": 1.25,
+    "RMSE": 0.46,
+    "bias": 0.33
+   }
+  },
+  "sinc, block": {
+   "6": [
+    0.196,
+    0.128,
+    0.287
+   ],
+   "15": [
+    0.181,
+    0.126,
+    0.26
+   ],
+   "pilot_predictor": {
+    "EF": 1.3,
+    "RMSE": 0.35,
+    "bias": -0.08
+   }
+  },
+  "sinc, row": {
+   "6": [
+    0.185,
+    0.134,
+    0.262
+   ],
+   "15": [
+    0.178,
+    0.119,
+    0.26
+   ],
+   "pilot_predictor": {
+    "EF": 1.3,
+    "RMSE": 0.35,
+    "bias": -0.09
+   }
+  }
+ },
+ "sigma_eq8_by_overlap": {
+  "mean_excess_pilot": 0.55,
+  "identical copies (2-ms scatter)": {
+   "mean_tau0": 0.133,
+   "sigma": 0.284
+  },
+  "J0, block": {
+   "mean_tau0": 0.197,
+   "sigma": 0.177
+  },
+  "J0, row": {
+   "mean_tau0": 0.197,
+   "sigma": 0.178
+  },
+  "coherent (same random coda)": {
+   "mean_tau0": 0.185,
+   "sigma": 0.206
+  },
+  "independent (random codas)": {
+   "mean_tau0": 0.362,
+   "sigma": null
+  },
+  "sinc, block": {
+   "mean_tau0": 0.196,
+   "sigma": 0.182
+  },
+  "sinc, row": {
+   "mean_tau0": 0.19,
+   "sigma": 0.194
+  }
+ },
+ "peak_decomposition_15_identical": {
+  "UM10382": {
+   "f_c_Hz": 11.8,
+   "S_wavelength_m": 158,
+   "share_within_9m": 0.36,
+   "weighted_separation_m": 11.6,
+   "largest_share": 0.58
+  },
+  "UM10389": {
+   "f_c_Hz": 27.0,
+   "S_wavelength_m": 69,
+   "share_within_9m": 1.0,
+   "weighted_separation_m": 1.9,
+   "largest_share": 0.71
+  },
+  "UM10456": {
+   "f_c_Hz": 25.4,
+   "S_wavelength_m": 74,
+   "share_within_9m": 0.87,
+   "weighted_separation_m": 5.9,
+   "largest_share": 0.41
+  },
+  "UM10459": {
+   "f_c_Hz": 27.5,
+   "S_wavelength_m": 68,
+   "share_within_9m": 1.0,
+   "weighted_separation_m": 0.0,
+   "largest_share": 1.05
+  },
+  "UM10460": {
+   "f_c_Hz": 15.1,
+   "S_wavelength_m": 123,
+   "share_within_9m": 0.66,
+   "weighted_separation_m": 6.4,
+   "largest_share": 0.61
+  }
+ }
+}

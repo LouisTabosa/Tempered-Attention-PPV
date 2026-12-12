@@ -1,0 +1,443 @@
+{
+ "event1_scatter": {
+  "hole_spacing_m": 4,
+  "n_holes": 10,
+  "n_stations": 8,
+  "residual_sd": 0.851,
+  "within_station_sd (between holes at a station)": 0.828,
+  "hole_effect_sd": 0.756,
+  "station_effect_sd": 0.348,
+  "hole_x_station_sd": 0.33
+ },
+ "superposition_25ms": {
+  "exact": 0.092,
+  "stat_0.0": 0.129,
+  "stat_0.2": 0.168,
+  "stat_0.4": 0.272,
+  "stat_0.6": 0.401,
+  "stat_0.8": 0.541,
+  "stat_0.83": 0.561,
+  "note": "mean over stations and N of tau = mean ln(PPV_N/PPV_1)/ln N; stat_s = amplitude scatter s + 2 ms"
+ },
+ "pilot_superposition_competitor": {
+  "n_pairs": 16,
+  "observed_tau_mean": 0.23,
+  "exact": {
+   "EF": 1.34,
+   "RMSE": 0.45,
+   "bias": -0.31
+  },
+  "stat_0.0": {
+   "EF": 1.32,
+   "RMSE": 0.41,
+   "bias": -0.22
+  },
+  "stat_0.2": {
+   "EF": 1.32,
+   "RMSE": 0.37,
+   "bias": -0.13
+  },
+  "stat_0.4": {
+   "EF": 1.28,
+   "RMSE": 0.37,
+   "bias": 0.12
+  },
+  "stat_0.6": {
+   "EF": 1.52,
+   "RMSE": 0.55,
+   "bias": 0.42
+  },
+  "stat_0.8": {
+   "EF": 2.12,
+   "RMSE": 0.82,
+   "bias": 0.73
+  },
+  "stat_0.83": {
+   "EF": 2.15,
+   "RMSE": 0.87,
+   "bias": 0.79
+  },
+  "sigma_a_matching_observed_tau": 0.32
+ },
+ "tau_sweep": {
+  "sigma_a_used": 0.32,
+  "pilot_x_range": [
+   0.3,
+   0.69
+  ],
+  "median_over_stations_by_dt": {
+   "tau_exact": {
+    "0.0": 1.0,
+    "10.0": 0.088,
+    "20.0": 0.084,
+    "30.0": 0.039,
+    "40.0": 0.124,
+    "50.0": 0.111,
+    "60.0": 0.157,
+    "70.0": 0.141,
+    "80.0": 0.189,
+    "90.0": 0.089,
+    "100.0": 0.054,
+    "110.0": 0.088,
+    "120.0": 0.045
+   },
+   "tau_stat": {
+    "0.0": 0.998,
+    "10.0": 0.218,
+    "20.0": 0.215,
+    "30.0": 0.199,
+    "40.0": 0.259,
+    "50.0": 0.265,
+    "60.0": 0.276,
+    "70.0": 0.26,
+    "80.0": 0.269,
+    "90.0": 0.232,
+    "100.0": 0.236,
+    "110.0": 0.221,
+    "120.0": 0.205
+   }
+  }
+ },
+ "larger_reference": {
+  "tau": 0.208,
+  "c": 0.502,
+  "metrics": {
+   "attention": {
+    "Event_5": {
+     "EF": 1.2,
+     "RMSE": 0.27,
+     "bias": 0.19
+    },
+    "Event_6": {
+     "EF": 1.19,
+     "RMSE": 0.16,
+     "bias": 0.07
+    },
+    "all": {
+     "EF": 1.2,
+     "RMSE": 0.21,
+     "bias": 0.11
+    }
+   },
+   "constant bias": {
+    "Event_5": {
+     "EF": 1.48,
+     "RMSE": 0.44,
+     "bias": -0.39
+    },
+    "Event_6": {
+     "EF": 2.34,
+     "RMSE": 0.87,
+     "bias": -0.86
+    },
+    "all": {
+     "EF": 2.05,
+     "RMSE": 0.74,
+     "bias": -0.69
+    }
+   },
+   "W per delay": {
+    "Event_5": {
+     "EF": 2.45,
+     "RMSE": 0.91,
+     "bias": -0.89
+    },
+    "Event_6": {
+     "EF": 3.87,
+     "RMSE": 1.37,
+     "bias": -1.36
+    },
+    "all": {
+     "EF": 3.38,
+     "RMSE": 1.22,
+     "bias": -1.19
+    }
+   }
+  }
+ },
+ "bootstrap": {
+  "site law": {
+   "n": 2000,
+   "beta_90": [
+    1.36,
+    1.88
+   ],
+   "tau_90": [
+    -0.04,
+    0.45
+   ],
+   "c_90": [
+    -0.11,
+    1.12
+   ],
+   "Event_5 attention bias 90%": [
+    -0.9,
+    1.2
+   ],
+   "Event_5 attention EF 90%": [
+    1.13,
+    3.59
+   ],
+   "Event_5 constant bias bias 90%": [
+    -0.87,
+    0.04
+   ],
+   "Event_5 constant bias EF 90%": [
+    1.2,
+    2.47
+   ],
+   "Event_5 P(EF attention < EF bias)": 0.551,
+   "Event_5 P(|bias attention| < |bias constant|)": 0.553,
+   "Event_6 attention bias 90%": [
+    -1.65,
+    1.66
+   ],
+   "Event_6 attention EF 90%": [
+    1.14,
+    7.03
+   ],
+   "Event_6 constant bias bias 90%": [
+    -1.59,
+    -0.21
+   ],
+   "Event_6 constant bias EF 90%": [
+    1.25,
+    4.77
+   ],
+   "Event_6 P(EF attention < EF bias)": 0.663,
+   "Event_6 P(|bias attention| < |bias constant|)": 0.664
+  },
+  "site law + pilot blasts": {
+   "n": 2000,
+   "beta_90": [
+    1.35,
+    1.87
+   ],
+   "tau_90": [
+    -0.07,
+    0.48
+   ],
+   "c_90": [
+    -0.17,
+    1.17
+   ],
+   "Event_5 attention bias 90%": [
+    -1.05,
+    1.37
+   ],
+   "Event_5 attention EF 90%": [
+    1.12,
+    4.45
+   ],
+   "Event_5 constant bias bias 90%": [
+    -0.89,
+    0.09
+   ],
+   "Event_5 constant bias EF 90%": [
+    1.19,
+    2.51
+   ],
+   "Event_5 P(EF attention < EF bias)": 0.492,
+   "Event_5 P(|bias attention| < |bias constant|)": 0.494,
+   "Event_6 attention bias 90%": [
+    -1.81,
+    1.89
+   ],
+   "Event_6 attention EF 90%": [
+    1.13,
+    8.67
+   ],
+   "Event_6 constant bias bias 90%": [
+    -1.61,
+    -0.15
+   ],
+   "Event_6 constant bias EF 90%": [
+    1.21,
+    4.86
+   ],
+   "Event_6 P(EF attention < EF bias)": 0.61,
+   "Event_6 P(|bias attention| < |bias constant|)": 0.612
+  }
+ },
+ "beta_far_records": {
+  "n": 60,
+  "lnK": 1.88,
+  "beta": 0.64,
+  "tau": 1.026,
+  "c": 2.54,
+  "metrics": {
+   "attention": {
+    "Event_5": {
+     "EF": 72.88,
+     "RMSE": 4.18,
+     "bias": 4.12
+    },
+    "Event_6": {
+     "EF": 491.13,
+     "RMSE": 6.24,
+     "bias": 6.23
+    },
+    "all": {
+     "EF": 428.92,
+     "RMSE": 5.56,
+     "bias": 5.44
+    }
+   },
+   "constant bias": {
+    "Event_5": {
+     "EF": 4.37,
+     "RMSE": 1.49,
+     "bias": 1.31
+    },
+    "Event_6": {
+     "EF": 5.27,
+     "RMSE": 1.71,
+     "bias": 1.7
+    },
+    "all": {
+     "EF": 5.18,
+     "RMSE": 1.63,
+     "bias": 1.55
+    }
+   },
+   "W per delay": {
+    "Event_5": {
+     "EF": 2.9,
+     "RMSE": 1.42,
+     "bias": -1.23
+    },
+    "Event_6": {
+     "EF": 2.41,
+     "RMSE": 0.86,
+     "bias": -0.84
+    },
+    "all": {
+     "EF": 2.45,
+     "RMSE": 1.1,
+     "bias": -0.99
+    }
+   }
+  }
+ },
+ "N_effective": {
+  "T = 1 s": {
+   "N_ef": [
+    40
+   ],
+   "attention": {
+    "Event_5": {
+     "EF": 1.14,
+     "RMSE": 0.23,
+     "bias": -0.13
+    },
+    "Event_6": {
+     "EF": 1.8,
+     "RMSE": 0.61,
+     "bias": -0.6
+    }
+   },
+   "implied tau": {
+    "Event_5": [
+     0.18,
+     0.3
+    ],
+    "Event_6": [
+     0.33,
+     0.44
+    ]
+   }
+  },
+  "T = 2 s": {
+   "N_ef": [
+    80
+   ],
+   "attention": {
+    "Event_5": {
+     "EF": 1.24,
+     "RMSE": 0.19,
+     "bias": 0.02
+    },
+    "Event_6": {
+     "EF": 1.56,
+     "RMSE": 0.48,
+     "bias": -0.45
+    }
+   },
+   "implied tau": {
+    "Event_5": [
+     0.15,
+     0.26
+    ],
+    "Event_6": [
+     0.27,
+     0.37
+    ]
+   }
+  },
+  "T = 5 s": {
+   "N_ef": [
+    185,
+    200
+   ],
+   "attention": {
+    "Event_5": {
+     "EF": 1.2,
+     "RMSE": 0.27,
+     "bias": 0.19
+    },
+    "Event_6": {
+     "EF": 1.29,
+     "RMSE": 0.3,
+     "bias": -0.26
+    }
+   },
+   "implied tau": {
+    "Event_5": [
+     0.13,
+     0.22
+    ],
+    "Event_6": [
+     0.23,
+     0.3
+    ]
+   }
+  }
+ },
+ "statistical_maximum": {
+  "m_N": {
+   "6": 1.249,
+   "15": 1.734,
+   "185": 2.722,
+   "991": 3.235
+  },
+  "sigma_fitted_on_pilot": 0.319,
+  "sigma_event1_within_station": 0.828,
+  "pilot_LOBO_site_law": {
+   "EF": 1.33,
+   "RMSE": 0.44,
+   "bias": 0.01
+  },
+  "pilot_LOBO_signature": {
+   "EF": 1.26,
+   "RMSE": 0.39,
+   "bias": 0.0
+  },
+  "larger": {
+   "Event_5": {
+    "EF": 1.23,
+    "RMSE": 0.19,
+    "bias": -0.03
+   },
+   "Event_6": {
+    "EF": 1.38,
+    "RMSE": 0.36,
+    "bias": -0.33
+   },
+   "all": {
+    "EF": 1.26,
+    "RMSE": 0.31,
+    "bias": -0.22
+   }
+  }
+ }
+}

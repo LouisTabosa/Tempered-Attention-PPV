@@ -1,0 +1,1763 @@
+{
+ "site_laws": {
+  "power": {
+   "lnK": 5.644,
+   "beta": 1.602,
+   "AIC": -23.9,
+   "resid_sd": 0.851
+  },
+  "bilinear": {
+   "lnK": 8.64,
+   "beta_near": 2.682,
+   "beta_far": 0.7,
+   "hinge_scaled_distance": 26.65,
+   "hinge_D_at_72kg_m": 226.0,
+   "hinge_D_at_153kg_m": 330.0,
+   "AIC": -32.5,
+   "resid_sd": 0.797,
+   "with_hole_fixed_effects": {
+    "beta_near": 2.565,
+    "beta_far": 0.956
+   }
+  },
+  "event1_station_distances_m": [
+   86.0,
+   154.0,
+   222.0,
+   290.0,
+   358.0,
+   426.0,
+   494.0,
+   562.0
+  ]
+ },
+ "event1_hole_effects": {
+  "table": [
+   {
+    "hole": 1,
+    "effect": 0.43,
+    "depth_m": 8.5,
+    "charge_kg": 72
+   },
+   {
+    "hole": 2,
+    "effect": -0.1,
+    "depth_m": 11.5,
+    "charge_kg": 72
+   },
+   {
+    "hole": 3,
+    "effect": -0.86,
+    "depth_m": 10.5,
+    "charge_kg": 72
+   },
+   {
+    "hole": 4,
+    "effect": -1.58,
+    "depth_m": 9.0,
+    "charge_kg": 72
+   },
+   {
+    "hole": 5,
+    "effect": 1.07,
+    "depth_m": 6.0,
+    "charge_kg": 32
+   },
+   {
+    "hole": 6,
+    "effect": 0.02,
+    "depth_m": 11.0,
+    "charge_kg": 72
+   },
+   {
+    "hole": 7,
+    "effect": 0.56,
+    "depth_m": 9.0,
+    "charge_kg": 72
+   },
+   {
+    "hole": 8,
+    "effect": 0.47,
+    "depth_m": 9.5,
+    "charge_kg": 72
+   },
+   {
+    "hole": 9,
+    "effect": -0.14,
+    "depth_m": 11.0,
+    "charge_kg": 72
+   },
+   {
+    "hole": 10,
+    "effect": 0.13,
+    "depth_m": 11.0,
+    "charge_kg": 72
+   }
+  ],
+  "sd": 0.756,
+  "sd_robust_MAD": 0.551,
+  "sd_without_holes_4_5": 0.456,
+  "corr_depth": -0.41,
+  "corr_depth_without_hole_5": -0.05,
+  "hole_x_station_sd": 0.33
+ },
+ "identical_superposition_25ms": {
+  "6": {
+   "exact_mean": 0.096,
+   "jitter2ms_mean": 0.127,
+   "jitter2ms_range": [
+    0.055,
+    0.173
+   ]
+  },
+  "15": {
+   "exact_mean": 0.087,
+   "jitter2ms_mean": 0.126,
+   "jitter2ms_range": [
+    0.083,
+    0.187
+   ]
+  },
+  "185": {
+   "exact_mean": 0.053,
+   "jitter2ms_mean": 0.108,
+   "jitter2ms_range": [
+    0.076,
+    0.146
+   ]
+  },
+  "991": {
+   "exact_mean": 0.04,
+   "jitter2ms_mean": 0.093,
+   "jitter2ms_range": [
+    0.067,
+    0.122
+   ]
+  }
+ },
+ "pilot": {
+  "power": {
+   "site law | W per delay": {
+    "EF": 1.71,
+    "RMSE": 0.65,
+    "bias": -0.5
+   },
+   "site law | total W": {
+    "EF": 4.17,
+    "RMSE": 1.51,
+    "bias": 1.44
+   },
+   "site law | constant bias (LOBO)": {
+    "EF": 1.4,
+    "RMSE": 0.45,
+    "bias": 0.01
+   },
+   "site law | attention (LOBO)": {
+    "EF": 1.32,
+    "RMSE": 0.44,
+    "bias": 0.01
+   },
+   "site law | statistical maximum (LOBO)": {
+    "EF": 1.34,
+    "RMSE": 0.44,
+    "bias": 0.01
+   },
+   "site law | Eq. (8) (LOBO)": {
+    "EF": 1.33,
+    "RMSE": 0.43,
+    "bias": 0.01
+   },
+   "site law | tau (all four blasts)": 0.208,
+   "site law | bias (all four blasts)": 0.502,
+   "site law | implied tau median, q25, q75, min, max": [
+    0.24,
+    0.06,
+    0.29,
+    -0.08,
+    0.7
+   ],
+   "signature hole | W per delay": {
+    "EF": 1.66,
+    "RMSE": 0.67,
+    "bias": -0.55
+   },
+   "signature hole | total W": {
+    "EF": 4.05,
+    "RMSE": 1.47,
+    "bias": 1.39
+   },
+   "signature hole | constant bias (LOBO)": {
+    "EF": 1.3,
+    "RMSE": 0.4,
+    "bias": 0.01
+   },
+   "signature hole | attention (LOBO)": {
+    "EF": 1.26,
+    "RMSE": 0.39,
+    "bias": -0.0
+   },
+   "signature hole | statistical maximum (LOBO)": {
+    "EF": 1.26,
+    "RMSE": 0.39,
+    "bias": 0.0
+   },
+   "signature hole | Eq. (8) (LOBO)": {
+    "EF": 1.25,
+    "RMSE": 0.36,
+    "bias": 0.0
+   },
+   "signature hole | superposition 25 ms": {
+    "EF": 1.34,
+    "RMSE": 0.45,
+    "bias": -0.31
+   },
+   "signature hole | superposition 25 ms, 2-ms scatter": {
+    "EF": 1.32,
+    "RMSE": 0.41,
+    "bias": -0.22
+   },
+   "signature hole | tau (all four blasts)": 0.225,
+   "signature hole | bias (all four blasts)": 0.55,
+   "signature hole | implied tau median, q25, q75, min, max": [
+    0.23,
+    0.11,
+    0.3,
+    0.02,
+    0.53
+   ],
+   "signature hole | per blast (mean error, RMSE)": {
+    "Test_1": {
+     "W per delay": [
+      -0.66,
+      0.83
+     ],
+     "constant bias (LOBO)": [
+      -0.15,
+      0.53
+     ],
+     "attention (LOBO)": [
+      -0.07,
+      0.51
+     ]
+    },
+    "Test_2": {
+     "W per delay": [
+      -0.45,
+      0.52
+     ],
+     "constant bias (LOBO)": [
+      0.14,
+      0.28
+     ],
+     "attention (LOBO)": [
+      -0.06,
+      0.25
+     ]
+    },
+    "Test_3": {
+     "W per delay": [
+      -0.68,
+      0.82
+     ],
+     "constant bias (LOBO)": [
+      -0.16,
+      0.5
+     ],
+     "attention (LOBO)": [
+      -0.09,
+      0.48
+     ]
+    },
+    "Test_4": {
+     "W per delay": [
+      -0.46,
+      0.52
+     ],
+     "constant bias (LOBO)": [
+      0.11,
+      0.26
+     ],
+     "attention (LOBO)": [
+      0.21,
+      0.31
+     ]
+    }
+   }
+  },
+  "bilinear": {
+   "site law | W per delay": {
+    "EF": 1.71,
+    "RMSE": 0.9,
+    "bias": 0.56
+   },
+   "site law | total W": {
+    "EF": 52.63,
+    "RMSE": 3.91,
+    "bias": 3.81
+   },
+   "site law | constant bias (LOBO)": {
+    "EF": 1.62,
+    "RMSE": 0.76,
+    "bias": 0.01
+   },
+   "site law | attention (LOBO)": {
+    "EF": 1.77,
+    "RMSE": 0.8,
+    "bias": 0.03
+   },
+   "site law | statistical maximum (LOBO)": {
+    "EF": 1.73,
+    "RMSE": 0.79,
+    "bias": 0.02
+   },
+   "site law | Eq. (8) (LOBO)": {
+    "EF": 2.18,
+    "RMSE": 1.09,
+    "bias": 0.89
+   },
+   "site law | tau (all four blasts)": -0.22,
+   "site law | bias (all four blasts)": -0.562,
+   "site law | implied tau median, q25, q75, min, max": [
+    -0.18,
+    -0.48,
+    -0.06,
+    -1.03,
+    0.34
+   ],
+   "signature hole | W per delay": {
+    "EF": 1.5,
+    "RMSE": 0.55,
+    "bias": -0.31
+   },
+   "signature hole | total W": {
+    "EF": 23.98,
+    "RMSE": 3.03,
+    "bias": 2.94
+   },
+   "signature hole | constant bias (LOBO)": {
+    "EF": 1.26,
+    "RMSE": 0.48,
+    "bias": -0.0
+   },
+   "signature hole | attention (LOBO)": {
+    "EF": 1.3,
+    "RMSE": 0.5,
+    "bias": -0.01
+   },
+   "signature hole | statistical maximum (LOBO)": {
+    "EF": 1.29,
+    "RMSE": 0.5,
+    "bias": -0.01
+   },
+   "signature hole | Eq. (8) (LOBO)": {
+    "EF": 1.2,
+    "RMSE": 0.45,
+    "bias": 0.04
+   },
+   "signature hole | superposition 25 ms": {
+    "EF": 1.34,
+    "RMSE": 0.42,
+    "bias": -0.07
+   },
+   "signature hole | superposition 25 ms, 2-ms scatter": {
+    "EF": 1.2,
+    "RMSE": 0.43,
+    "bias": 0.01
+   },
+   "signature hole | tau (all four blasts)": 0.123,
+   "signature hole | bias (all four blasts)": 0.312,
+   "signature hole | implied tau median, q25, q75, min, max": [
+    0.13,
+    0.02,
+    0.2,
+    -0.17,
+    0.51
+   ],
+   "signature hole | per blast (mean error, RMSE)": {
+    "Test_1": {
+     "W per delay": [
+      -0.58,
+      0.76
+     ],
+     "constant bias (LOBO)": [
+      -0.36,
+      0.61
+     ],
+     "attention (LOBO)": [
+      -0.36,
+      0.61
+     ]
+    },
+    "Test_2": {
+     "W per delay": [
+      -0.36,
+      0.45
+     ],
+     "constant bias (LOBO)": [
+      -0.06,
+      0.28
+     ],
+     "attention (LOBO)": [
+      -0.16,
+      0.32
+     ]
+    },
+    "Test_3": {
+     "W per delay": [
+      -0.25,
+      0.6
+     ],
+     "constant bias (LOBO)": [
+      0.08,
+      0.55
+     ],
+     "attention (LOBO)": [
+      0.11,
+      0.55
+     ]
+    },
+    "Test_4": {
+     "W per delay": [
+      -0.03,
+      0.31
+     ],
+     "constant bias (LOBO)": [
+      0.37,
+      0.48
+     ],
+     "attention (LOBO)": [
+      0.43,
+      0.53
+     ]
+    }
+   }
+  }
+ },
+ "pilot_local_slope": {
+  "pairs at 30 m or more and signature": {
+   "n": 21,
+   "beta": 1.7,
+   "se": 0.92
+  },
+  "all pairs and signature": {
+   "n": 25,
+   "beta": 1.29,
+   "se": 0.2
+  },
+  "signature hole alone": {
+   "n": 5,
+   "beta": 1.64
+  }
+ },
+ "signature_hole_vs_site_law": {
+  "power": 0.09,
+  "bilinear": 1.02,
+  "note": "mean of predicted minus observed ln PPV of the signature hole at the five stations"
+ },
+ "signature_uncertainty": {
+  "shift_per_unit_delta": 0.401,
+  "sd_tau | hole effect 0.33": 0.146,
+  "sd_tau | hole effect 0.46": 0.194,
+  "sd_tau | hole effect 0.55": 0.229,
+  "sd_tau | hole effect 0.76": 0.311,
+  "tau_shift_range_event1_hole_effects": [
+   -0.43,
+   0.63
+  ]
+ },
+ "REM": {
+  "N=6|tau0=0.09|sigma=0.32": {
+   "tau_eff": 0.241,
+   "regime": "frozen",
+   "sigma_over_tau0": 3.56,
+   "sqrt_2lnN": 1.89,
+   "asymptote": 0.338
+  },
+  "N=6|tau0=0.09|sigma=0.46": {
+   "tau_eff": 0.335,
+   "regime": "frozen",
+   "sigma_over_tau0": 5.11,
+   "sqrt_2lnN": 1.89,
+   "asymptote": 0.486
+  },
+  "N=6|tau0=0.09|sigma=0.76": {
+   "tau_eff": 0.543,
+   "regime": "frozen",
+   "sigma_over_tau0": 8.44,
+   "sqrt_2lnN": 1.89,
+   "asymptote": 0.803
+  },
+  "N=6|tau0=0.13|sigma=0.32": {
+   "tau_eff": 0.258,
+   "regime": "frozen",
+   "sigma_over_tau0": 2.46,
+   "sqrt_2lnN": 1.89,
+   "asymptote": 0.338
+  },
+  "N=6|tau0=0.13|sigma=0.46": {
+   "tau_eff": 0.347,
+   "regime": "frozen",
+   "sigma_over_tau0": 3.54,
+   "sqrt_2lnN": 1.89,
+   "asymptote": 0.486
+  },
+  "N=6|tau0=0.13|sigma=0.76": {
+   "tau_eff": 0.55,
+   "regime": "frozen",
+   "sigma_over_tau0": 5.85,
+   "sqrt_2lnN": 1.89,
+   "asymptote": 0.803
+  },
+  "N=15|tau0=0.09|sigma=0.32": {
+   "tau_eff": 0.222,
+   "regime": "frozen",
+   "sigma_over_tau0": 3.56,
+   "sqrt_2lnN": 2.33,
+   "asymptote": 0.275
+  },
+  "N=15|tau0=0.09|sigma=0.46": {
+   "tau_eff": 0.308,
+   "regime": "frozen",
+   "sigma_over_tau0": 5.11,
+   "sqrt_2lnN": 2.33,
+   "asymptote": 0.395
+  },
+  "N=15|tau0=0.09|sigma=0.76": {
+   "tau_eff": 0.497,
+   "regime": "frozen",
+   "sigma_over_tau0": 8.44,
+   "sqrt_2lnN": 2.33,
+   "asymptote": 0.653
+  },
+  "N=15|tau0=0.13|sigma=0.32": {
+   "tau_eff": 0.239,
+   "regime": "frozen",
+   "sigma_over_tau0": 2.46,
+   "sqrt_2lnN": 2.33,
+   "asymptote": 0.275
+  },
+  "N=15|tau0=0.13|sigma=0.46": {
+   "tau_eff": 0.32,
+   "regime": "frozen",
+   "sigma_over_tau0": 3.54,
+   "sqrt_2lnN": 2.33,
+   "asymptote": 0.395
+  },
+  "N=15|tau0=0.13|sigma=0.76": {
+   "tau_eff": 0.504,
+   "regime": "frozen",
+   "sigma_over_tau0": 5.85,
+   "sqrt_2lnN": 2.33,
+   "asymptote": 0.653
+  },
+  "N=185|tau0=0.09|sigma=0.32": {
+   "tau_eff": 0.181,
+   "regime": "frozen",
+   "sigma_over_tau0": 3.56,
+   "sqrt_2lnN": 3.23,
+   "asymptote": 0.198
+  },
+  "N=185|tau0=0.09|sigma=0.46": {
+   "tau_eff": 0.248,
+   "regime": "frozen",
+   "sigma_over_tau0": 5.11,
+   "sqrt_2lnN": 3.23,
+   "asymptote": 0.285
+  },
+  "N=185|tau0=0.09|sigma=0.76": {
+   "tau_eff": 0.4,
+   "regime": "frozen",
+   "sigma_over_tau0": 8.44,
+   "sqrt_2lnN": 3.23,
+   "asymptote": 0.47
+  },
+  "N=185|tau0=0.13|sigma=0.32": {
+   "tau_eff": 0.2,
+   "regime": "hot",
+   "sigma_over_tau0": 2.46,
+   "sqrt_2lnN": 3.23,
+   "asymptote": 0.205
+  },
+  "N=185|tau0=0.13|sigma=0.46": {
+   "tau_eff": 0.261,
+   "regime": "frozen",
+   "sigma_over_tau0": 3.54,
+   "sqrt_2lnN": 3.23,
+   "asymptote": 0.285
+  },
+  "N=185|tau0=0.13|sigma=0.76": {
+   "tau_eff": 0.406,
+   "regime": "frozen",
+   "sigma_over_tau0": 5.85,
+   "sqrt_2lnN": 3.23,
+   "asymptote": 0.47
+  },
+  "N=991|tau0=0.09|sigma=0.32": {
+   "tau_eff": 0.166,
+   "regime": "hot",
+   "sigma_over_tau0": 3.56,
+   "sqrt_2lnN": 3.71,
+   "asymptote": 0.172
+  },
+  "N=991|tau0=0.09|sigma=0.46": {
+   "tau_eff": 0.226,
+   "regime": "frozen",
+   "sigma_over_tau0": 5.11,
+   "sqrt_2lnN": 3.71,
+   "asymptote": 0.248
+  },
+  "N=991|tau0=0.09|sigma=0.76": {
+   "tau_eff": 0.363,
+   "regime": "frozen",
+   "sigma_over_tau0": 8.44,
+   "sqrt_2lnN": 3.71,
+   "asymptote": 0.409
+  },
+  "N=991|tau0=0.13|sigma=0.32": {
+   "tau_eff": 0.186,
+   "regime": "hot",
+   "sigma_over_tau0": 2.46,
+   "sqrt_2lnN": 3.71,
+   "asymptote": 0.187
+  },
+  "N=991|tau0=0.13|sigma=0.46": {
+   "tau_eff": 0.239,
+   "regime": "hot",
+   "sigma_over_tau0": 3.54,
+   "sqrt_2lnN": 3.71,
+   "asymptote": 0.248
+  },
+  "N=991|tau0=0.13|sigma=0.76": {
+   "tau_eff": 0.37,
+   "regime": "frozen",
+   "sigma_over_tau0": 5.85,
+   "sqrt_2lnN": 3.71,
+   "asymptote": 0.409
+  }
+ },
+ "REM_calibration": {
+  "power": {
+   "mean_excess_pilot": 0.55,
+   "sigma": 0.284,
+   "predicted_tau_eff": {
+    "185": 0.174,
+    "991": 0.153
+   }
+  },
+  "bilinear": {
+   "mean_excess_pilot": 0.312,
+   "sigma": 0.0,
+   "predicted_tau_eff": {
+    "185": 0.108,
+    "991": 0.093
+   }
+  }
+ },
+ "larger": {
+  "power": {
+   "tau": 0.208,
+   "c": 0.502,
+   "sigma": 0.318,
+   "sigma_eq8": 0.244,
+   "metrics": {
+    "W per delay": {
+     "Event_5": {
+      "EF": 2.45,
+      "RMSE": 0.91,
+      "bias": -0.89
+     },
+     "Event_6": {
+      "EF": 3.87,
+      "RMSE": 1.37,
+      "bias": -1.36
+     },
+     "all": {
+      "EF": 3.38,
+      "RMSE": 1.22,
+      "bias": -1.19
+     }
+    },
+    "constant bias": {
+     "Event_5": {
+      "EF": 1.48,
+      "RMSE": 0.44,
+      "bias": -0.39
+     },
+     "Event_6": {
+      "EF": 2.34,
+      "RMSE": 0.87,
+      "bias": -0.86
+     },
+     "all": {
+      "EF": 2.05,
+      "RMSE": 0.74,
+      "bias": -0.69
+     }
+    },
+    "statistical maximum": {
+     "Event_5": {
+      "EF": 1.23,
+      "RMSE": 0.19,
+      "bias": -0.03
+     },
+     "Event_6": {
+      "EF": 1.38,
+      "RMSE": 0.36,
+      "bias": -0.33
+     },
+     "all": {
+      "EF": 1.26,
+      "RMSE": 0.31,
+      "bias": -0.22
+     }
+    },
+    "attention": {
+     "Event_5": {
+      "EF": 1.2,
+      "RMSE": 0.27,
+      "bias": 0.19
+     },
+     "Event_6": {
+      "EF": 1.19,
+      "RMSE": 0.16,
+      "bias": 0.07
+     },
+     "all": {
+      "EF": 1.2,
+      "RMSE": 0.21,
+      "bias": 0.11
+     }
+    },
+    "Eq. (8)": {
+     "Event_5": {
+      "EF": 1.18,
+      "RMSE": 0.2,
+      "bias": -0.07
+     },
+     "Event_6": {
+      "EF": 1.49,
+      "RMSE": 0.44,
+      "bias": -0.41
+     },
+     "all": {
+      "EF": 1.33,
+      "RMSE": 0.37,
+      "bias": -0.28
+     }
+    },
+    "superposition, identical copies": {
+     "Event_5": {
+      "EF": 1.39,
+      "RMSE": 0.38,
+      "bias": -0.33
+     },
+     "Event_6": {
+      "EF": 2.03,
+      "RMSE": 0.73,
+      "bias": -0.72
+     },
+     "all": {
+      "EF": 1.77,
+      "RMSE": 0.62,
+      "bias": -0.57
+     }
+    },
+    "superposition, independent codas": {
+     "Event_5": {
+      "EF": 1.6,
+      "RMSE": 0.51,
+      "bias": 0.47
+     },
+     "Event_6": {
+      "EF": 1.14,
+      "RMSE": 0.19,
+      "bias": 0.12
+     },
+     "all": {
+      "EF": 1.28,
+      "RMSE": 0.35,
+      "bias": 0.25
+     }
+    }
+   },
+   "implied_tau": {
+    "Event_5": [
+     0.22,
+     0.17,
+     0.13
+    ],
+    "Event_6": [
+     0.2,
+     0.23,
+     0.21,
+     0.18,
+     0.17
+    ]
+   },
+   "N_ef T=1 s": {
+    "Event_5": {
+     "attention": {
+      "EF": 1.14,
+      "RMSE": 0.23,
+      "bias": -0.13
+     },
+     "statistical maximum": {
+      "EF": 1.24,
+      "RMSE": 0.28,
+      "bias": -0.21
+     },
+     "Eq. (8)": {
+      "EF": 1.27,
+      "RMSE": 0.3,
+      "bias": -0.23
+     }
+    },
+    "Event_6": {
+     "attention": {
+      "EF": 1.8,
+      "RMSE": 0.61,
+      "bias": -0.6
+     },
+     "statistical maximum": {
+      "EF": 1.95,
+      "RMSE": 0.69,
+      "bias": -0.68
+     },
+     "Eq. (8)": {
+      "EF": 2.0,
+      "RMSE": 0.72,
+      "bias": -0.7
+     }
+    }
+   },
+   "N_ef T=2 s": {
+    "Event_5": {
+     "attention": {
+      "EF": 1.24,
+      "RMSE": 0.19,
+      "bias": 0.02
+     },
+     "statistical maximum": {
+      "EF": 1.13,
+      "RMSE": 0.22,
+      "bias": -0.12
+     },
+     "Eq. (8)": {
+      "EF": 1.17,
+      "RMSE": 0.24,
+      "bias": -0.15
+     }
+    },
+    "Event_6": {
+     "attention": {
+      "EF": 1.56,
+      "RMSE": 0.48,
+      "bias": -0.45
+     },
+     "statistical maximum": {
+      "EF": 1.79,
+      "RMSE": 0.61,
+      "bias": -0.59
+     },
+     "Eq. (8)": {
+      "EF": 1.84,
+      "RMSE": 0.64,
+      "bias": -0.62
+     }
+    }
+   },
+   "N_ef T=5 s": {
+    "Event_5": {
+     "attention": {
+      "EF": 1.2,
+      "RMSE": 0.27,
+      "bias": 0.19
+     },
+     "statistical maximum": {
+      "EF": 1.23,
+      "RMSE": 0.19,
+      "bias": -0.03
+     },
+     "Eq. (8)": {
+      "EF": 1.18,
+      "RMSE": 0.2,
+      "bias": -0.07
+     }
+    },
+    "Event_6": {
+     "attention": {
+      "EF": 1.29,
+      "RMSE": 0.3,
+      "bias": -0.26
+     },
+     "statistical maximum": {
+      "EF": 1.61,
+      "RMSE": 0.51,
+      "bias": -0.49
+     },
+     "Eq. (8)": {
+      "EF": 1.68,
+      "RMSE": 0.55,
+      "bias": -0.53
+     }
+    }
+   }
+  },
+  "bilinear": {
+   "tau": -0.22,
+   "c": -0.562,
+   "sigma": -0.341,
+   "sigma_eq8": 0.0,
+   "metrics": {
+    "W per delay": {
+     "Event_5": {
+      "EF": 2.84,
+      "RMSE": 0.95,
+      "bias": -0.89
+     },
+     "Event_6": {
+      "EF": 2.45,
+      "RMSE": 0.88,
+      "bias": -0.86
+     },
+     "all": {
+      "EF": 2.49,
+      "RMSE": 0.91,
+      "bias": -0.87
+     }
+    },
+    "constant bias": {
+     "Event_5": {
+      "EF": 4.98,
+      "RMSE": 1.49,
+      "bias": -1.45
+     },
+     "Event_6": {
+      "EF": 4.3,
+      "RMSE": 1.44,
+      "bias": -1.42
+     },
+     "all": {
+      "EF": 4.37,
+      "RMSE": 1.46,
+      "bias": -1.44
+     }
+    },
+    "statistical maximum": {
+     "Event_5": {
+      "EF": 7.2,
+      "RMSE": 1.85,
+      "bias": -1.82
+     },
+     "Event_6": {
+      "EF": 7.41,
+      "RMSE": 1.98,
+      "bias": -1.97
+     },
+     "all": {
+      "EF": 7.31,
+      "RMSE": 1.93,
+      "bias": -1.91
+     }
+    },
+    "attention": {
+     "Event_5": {
+      "EF": 8.97,
+      "RMSE": 2.07,
+      "bias": -2.04
+     },
+     "Event_6": {
+      "EF": 11.22,
+      "RMSE": 2.39,
+      "bias": -2.38
+     },
+     "all": {
+      "EF": 9.78,
+      "RMSE": 2.27,
+      "bias": -2.26
+     }
+    },
+    "Eq. (8)": {
+     "Event_5": {
+      "EF": 1.61,
+      "RMSE": 0.45,
+      "bias": -0.33
+     },
+     "Event_6": {
+      "EF": 1.29,
+      "RMSE": 0.28,
+      "bias": -0.22
+     },
+     "all": {
+      "EF": 1.31,
+      "RMSE": 0.35,
+      "bias": -0.26
+     }
+    },
+    "superposition, identical copies": {
+     "Event_5": {
+      "EF": 1.61,
+      "RMSE": 0.45,
+      "bias": -0.33
+     },
+     "Event_6": {
+      "EF": 1.29,
+      "RMSE": 0.28,
+      "bias": -0.22
+     },
+     "all": {
+      "EF": 1.31,
+      "RMSE": 0.35,
+      "bias": -0.26
+     }
+    },
+    "superposition, independent codas": {
+     "Event_5": {
+      "EF": 1.38,
+      "RMSE": 0.57,
+      "bias": 0.47
+     },
+     "Event_6": {
+      "EF": 1.8,
+      "RMSE": 0.65,
+      "bias": 0.62
+     },
+     "all": {
+      "EF": 1.77,
+      "RMSE": 0.62,
+      "bias": 0.57
+     }
+    }
+   },
+   "implied_tau": {
+    "Event_5": [
+     0.23,
+     0.2,
+     0.09
+    ],
+    "Event_6": [
+     0.13,
+     0.16,
+     0.13,
+     0.1,
+     0.09
+    ]
+   },
+   "N_ef T=1 s": {
+    "Event_5": {
+     "attention": {
+      "EF": 6.4,
+      "RMSE": 1.73,
+      "bias": -1.71
+     },
+     "statistical maximum": {
+      "EF": 5.92,
+      "RMSE": 1.66,
+      "bias": -1.63
+     },
+     "Eq. (8)": {
+      "EF": 1.83,
+      "RMSE": 0.55,
+      "bias": -0.45
+     }
+    },
+    "Event_6": {
+     "attention": {
+      "EF": 5.53,
+      "RMSE": 1.68,
+      "bias": -1.68
+     },
+     "statistical maximum": {
+      "EF": 5.12,
+      "RMSE": 1.61,
+      "bias": -1.6
+     },
+     "Eq. (8)": {
+      "EF": 1.58,
+      "RMSE": 0.46,
+      "bias": -0.42
+     }
+    }
+   },
+   "N_ef T=2 s": {
+    "Event_5": {
+     "attention": {
+      "EF": 7.45,
+      "RMSE": 1.88,
+      "bias": -1.86
+     },
+     "statistical maximum": {
+      "EF": 6.51,
+      "RMSE": 1.75,
+      "bias": -1.72
+     },
+     "Eq. (8)": {
+      "EF": 1.72,
+      "RMSE": 0.5,
+      "bias": -0.39
+     }
+    },
+    "Event_6": {
+     "attention": {
+      "EF": 6.44,
+      "RMSE": 1.84,
+      "bias": -1.83
+     },
+     "statistical maximum": {
+      "EF": 5.62,
+      "RMSE": 1.7,
+      "bias": -1.69
+     },
+     "Eq. (8)": {
+      "EF": 1.49,
+      "RMSE": 0.4,
+      "bias": -0.36
+     }
+    }
+   },
+   "N_ef T=5 s": {
+    "Event_5": {
+     "attention": {
+      "EF": 8.97,
+      "RMSE": 2.07,
+      "bias": -2.04
+     },
+     "statistical maximum": {
+      "EF": 7.2,
+      "RMSE": 1.85,
+      "bias": -1.82
+     },
+     "Eq. (8)": {
+      "EF": 1.61,
+      "RMSE": 0.45,
+      "bias": -0.33
+     }
+    },
+    "Event_6": {
+     "attention": {
+      "EF": 7.88,
+      "RMSE": 2.04,
+      "bias": -2.03
+     },
+     "statistical maximum": {
+      "EF": 6.28,
+      "RMSE": 1.81,
+      "bias": -1.8
+     },
+     "Eq. (8)": {
+      "EF": 1.39,
+      "RMSE": 0.34,
+      "bias": -0.29
+     }
+    }
+   }
+  }
+ },
+ "eq8_predictor": {
+  "overlap_tau_by_N": {
+   "6": 0.127,
+   "15": 0.126,
+   "185": 0.108,
+   "991": 0.093
+  },
+  "sigma_site_law": 0.244,
+  "sigma_signature_hole": 0.282,
+  "tau_eff_site_law": {
+   "6": 0.211,
+   "15": 0.197,
+   "185": 0.159,
+   "991": 0.138
+  },
+  "tau_eff_signature_hole": {
+   "6": 0.233,
+   "15": 0.216,
+   "185": 0.174,
+   "991": 0.152
+  }
+ },
+ "charge_exponent": {
+  "alpha=0.3": {
+   "tau": 0.275,
+   "c": 0.67,
+   "sigma": 0.421,
+   "EF": {
+    "W per delay": {
+     "Event_5": 3.24,
+     "Event_6": 8.72
+    },
+    "constant bias": {
+     "Event_5": 1.66,
+     "Event_6": 4.46
+    },
+    "statistical maximum": {
+     "Event_5": 1.2,
+     "Event_6": 2.23
+    },
+    "attention": {
+     "Event_5": 1.3,
+     "Event_6": 1.31
+    },
+    "Eq. (8)": {
+     "Event_5": 1.16,
+     "Event_6": 2.38
+    },
+    "superposition, identical copies": {
+     "Event_5": 1.84,
+     "Event_6": 4.58
+    },
+    "superposition, independent codas": {
+     "Event_5": 1.21,
+     "Event_6": 1.98
+    }
+   }
+  },
+  "alpha=0.4": {
+   "tau": 0.239,
+   "c": 0.58,
+   "sigma": 0.366,
+   "EF": {
+    "W per delay": {
+     "Event_5": 2.81,
+     "Event_6": 5.78
+    },
+    "constant bias": {
+     "Event_5": 1.58,
+     "Event_6": 3.24
+    },
+    "statistical maximum": {
+     "Event_5": 1.2,
+     "Event_6": 1.77
+    },
+    "attention": {
+     "Event_5": 1.24,
+     "Event_6": 1.11
+    },
+    "Eq. (8)": {
+     "Event_5": 1.16,
+     "Event_6": 1.91
+    },
+    "superposition, identical copies": {
+     "Event_5": 1.6,
+     "Event_6": 3.03
+    },
+    "superposition, independent codas": {
+     "Event_5": 1.4,
+     "Event_6": 1.31
+    }
+   }
+  },
+  "alpha=0.5": {
+   "tau": 0.208,
+   "c": 0.502,
+   "sigma": 0.318,
+   "EF": {
+    "W per delay": {
+     "Event_5": 2.45,
+     "Event_6": 3.87
+    },
+    "constant bias": {
+     "Event_5": 1.48,
+     "Event_6": 2.34
+    },
+    "statistical maximum": {
+     "Event_5": 1.23,
+     "Event_6": 1.38
+    },
+    "attention": {
+     "Event_5": 1.2,
+     "Event_6": 1.19
+    },
+    "Eq. (8)": {
+     "Event_5": 1.18,
+     "Event_6": 1.49
+    },
+    "superposition, identical copies": {
+     "Event_5": 1.39,
+     "Event_6": 2.03
+    },
+    "superposition, independent codas": {
+     "Event_5": 1.6,
+     "Event_6": 1.14
+    }
+   }
+  },
+  "alpha=0.6": {
+   "tau": 0.182,
+   "c": 0.437,
+   "sigma": 0.277,
+   "EF": {
+    "W per delay": {
+     "Event_5": 2.15,
+     "Event_6": 2.62
+    },
+    "constant bias": {
+     "Event_5": 1.39,
+     "Event_6": 1.69
+    },
+    "statistical maximum": {
+     "Event_5": 1.27,
+     "Event_6": 1.09
+    },
+    "attention": {
+     "Event_5": 1.2,
+     "Event_6": 1.34
+    },
+    "Eq. (8)": {
+     "Event_5": 1.23,
+     "Event_6": 1.15
+    },
+    "superposition, identical copies": {
+     "Event_5": 1.22,
+     "Event_6": 1.38
+    },
+    "superposition, independent codas": {
+     "Event_5": 1.83,
+     "Event_6": 1.68
+    }
+   }
+  },
+  "alpha=0.7": {
+   "tau": 0.161,
+   "c": 0.384,
+   "sigma": 0.245,
+   "EF": {
+    "W per delay": {
+     "Event_5": 1.89,
+     "Event_6": 1.8
+    },
+    "constant bias": {
+     "Event_5": 1.29,
+     "Event_6": 1.23
+    },
+    "statistical maximum": {
+     "Event_5": 1.31,
+     "Event_6": 1.23
+    },
+    "attention": {
+     "Event_5": 1.22,
+     "Event_6": 1.68
+    },
+    "Eq. (8)": {
+     "Event_5": 1.31,
+     "Event_6": 1.16
+    },
+    "superposition, identical copies": {
+     "Event_5": 1.21,
+     "Event_6": 1.2
+    },
+    "superposition, independent codas": {
+     "Event_5": 2.07,
+     "Event_6": 2.44
+    }
+   }
+  }
+ },
+ "bootstrap": {
+  "bilinear": {
+   "tau_90": [
+    -0.57,
+    0.09
+   ],
+   "beta_90": [
+    2.11,
+    3.39
+   ],
+   "Event_5 P(attention < constant bias)": 0.12,
+   "Event_5 P(attention < statistical maximum)": 0.11,
+   "Event_5 EF attention / constant bias / stat max (median)": [
+    10.35,
+    5.25,
+    8.15
+   ],
+   "Event_5 EF Eq. (8) (median)": 1.6,
+   "Event_5 P(attention < Eq. (8))": 0.03,
+   "Event_5 P(Eq. (8) < constant bias)": 0.99,
+   "Event_6 P(attention < constant bias)": 0.11,
+   "Event_6 P(attention < statistical maximum)": 0.1,
+   "Event_6 EF attention / constant bias / stat max (median)": [
+    14.14,
+    4.68,
+    8.91
+   ],
+   "Event_6 EF Eq. (8) (median)": 1.3,
+   "Event_6 P(attention < Eq. (8))": 0.02,
+   "Event_6 P(Eq. (8) < constant bias)": 0.99
+  },
+  "power": {
+   "tau_90": [
+    -0.03,
+    0.45
+   ],
+   "beta_90": [
+    1.37,
+    1.86
+   ],
+   "Event_5 P(attention < constant bias)": 0.56,
+   "Event_5 P(attention < statistical maximum)": 0.45,
+   "Event_5 EF attention / constant bias / stat max (median)": [
+    1.58,
+    1.54,
+    1.44
+   ],
+   "Event_5 EF Eq. (8) (median)": 1.28,
+   "Event_5 P(attention < Eq. (8))": 0.24,
+   "Event_5 P(Eq. (8) < constant bias)": 0.74,
+   "Event_6 P(attention < constant bias)": 0.67,
+   "Event_6 P(attention < statistical maximum)": 0.53,
+   "Event_6 EF attention / constant bias / stat max (median)": [
+    2.01,
+    2.44,
+    1.83
+   ],
+   "Event_6 EF Eq. (8) (median)": 1.7,
+   "Event_6 P(attention < Eq. (8))": 0.38,
+   "Event_6 P(Eq. (8) < constant bias)": 0.88
+  }
+ },
+ "same_distance_reference": {
+  "pilot power | beta beyond 562 m = 0.70": {
+   "pilot_signature_tau_c_sigma": [
+    0.225,
+    0.55,
+    0.345
+   ],
+   "sigma_eq8": 0.282,
+   "Event_5": {
+    "excess": [
+     1.6,
+     0.76,
+     0.3
+    ],
+    "implied_tau": [
+     0.31,
+     0.15,
+     0.06
+    ],
+    "attention": {
+     "EF": 1.54,
+     "RMSE": 0.61,
+     "bias": 0.28
+    },
+    "constant bias": {
+     "EF": 1.28,
+     "RMSE": 0.64,
+     "bias": -0.34
+    },
+    "statistical maximum": {
+     "EF": 1.89,
+     "RMSE": 0.54,
+     "bias": 0.05
+    },
+    "W per delay": {
+     "EF": 2.14,
+     "RMSE": 1.04,
+     "bias": -0.89
+    },
+    "Eq. (8)": {
+     "EF": 1.83,
+     "RMSE": 0.54,
+     "bias": 0.02
+    }
+   },
+   "Event_6": {
+    "excess": [
+     0.07,
+     0.31,
+     0.11,
+     -0.11,
+     -0.19
+    ],
+    "implied_tau": [
+     0.01,
+     0.05,
+     0.02,
+     -0.02,
+     -0.03
+    ],
+    "attention": {
+     "EF": 4.39,
+     "RMSE": 1.52,
+     "bias": 1.51
+    },
+    "constant bias": {
+     "EF": 1.61,
+     "RMSE": 0.54,
+     "bias": 0.51
+    },
+    "statistical maximum": {
+     "EF": 2.84,
+     "RMSE": 1.09,
+     "bias": 1.08
+    },
+    "W per delay": {
+     "EF": 1.12,
+     "RMSE": 0.18,
+     "bias": -0.04
+    },
+    "Eq. (8)": {
+     "EF": 2.65,
+     "RMSE": 1.03,
+     "bias": 1.01
+    }
+   }
+  },
+  "pilot power | beta beyond 562 m = 1.60": {
+   "pilot_signature_tau_c_sigma": [
+    0.225,
+    0.55,
+    0.345
+   ],
+   "sigma_eq8": 0.282,
+   "Event_5": {
+    "excess": [
+     1.6,
+     0.76,
+     0.56
+    ],
+    "implied_tau": [
+     0.31,
+     0.15,
+     0.11
+    ],
+    "attention": {
+     "EF": 1.54,
+     "RMSE": 0.5,
+     "bias": 0.2
+    },
+    "constant bias": {
+     "EF": 1.24,
+     "RMSE": 0.62,
+     "bias": -0.42
+    },
+    "statistical maximum": {
+     "EF": 1.47,
+     "RMSE": 0.45,
+     "bias": -0.03
+    },
+    "W per delay": {
+     "EF": 2.14,
+     "RMSE": 1.07,
+     "bias": -0.97
+    },
+    "Eq. (8)": {
+     "EF": 1.42,
+     "RMSE": 0.46,
+     "bias": -0.07
+    }
+   },
+   "Event_6": {
+    "excess": [
+     1.25,
+     1.5,
+     1.31,
+     1.13,
+     1.1
+    ],
+    "implied_tau": [
+     0.18,
+     0.22,
+     0.19,
+     0.16,
+     0.16
+    ],
+    "attention": {
+     "EF": 1.36,
+     "RMSE": 0.33,
+     "bias": 0.29
+    },
+    "constant bias": {
+     "EF": 2.01,
+     "RMSE": 0.72,
+     "bias": -0.71
+    },
+    "statistical maximum": {
+     "EF": 1.14,
+     "RMSE": 0.2,
+     "bias": -0.14
+    },
+    "W per delay": {
+     "EF": 3.48,
+     "RMSE": 1.27,
+     "bias": -1.26
+    },
+    "Eq. (8)": {
+     "EF": 1.22,
+     "RMSE": 0.26,
+     "bias": -0.21
+    }
+   }
+  },
+  "pilot bilinear | beta beyond 562 m = 0.70": {
+   "pilot_signature_tau_c_sigma": [
+    0.123,
+    0.312,
+    0.19
+   ],
+   "sigma_eq8": 0.0,
+   "Event_5": {
+    "excess": [
+     1.6,
+     0.76,
+     0.3
+    ],
+    "implied_tau": [
+     0.31,
+     0.15,
+     0.06
+    ],
+    "attention": {
+     "EF": 1.4,
+     "RMSE": 0.59,
+     "bias": -0.25
+    },
+    "constant bias": {
+     "EF": 1.57,
+     "RMSE": 0.79,
+     "bias": -0.58
+    },
+    "statistical maximum": {
+     "EF": 1.27,
+     "RMSE": 0.65,
+     "bias": -0.37
+    },
+    "W per delay": {
+     "EF": 2.14,
+     "RMSE": 1.04,
+     "bias": -0.89
+    },
+    "Eq. (8)": {
+     "EF": 1.3,
+     "RMSE": 0.63,
+     "bias": -0.32
+    }
+   },
+   "Event_6": {
+    "excess": [
+     0.07,
+     0.31,
+     0.11,
+     -0.11,
+     -0.19
+    ],
+    "implied_tau": [
+     0.01,
+     0.05,
+     0.02,
+     -0.02,
+     -0.03
+    ],
+    "attention": {
+     "EF": 2.17,
+     "RMSE": 0.83,
+     "bias": 0.81
+    },
+    "constant bias": {
+     "EF": 1.27,
+     "RMSE": 0.33,
+     "bias": 0.27
+    },
+    "statistical maximum": {
+     "EF": 1.72,
+     "RMSE": 0.6,
+     "bias": 0.58
+    },
+    "W per delay": {
+     "EF": 1.12,
+     "RMSE": 0.18,
+     "bias": -0.04
+    },
+    "Eq. (8)": {
+     "EF": 1.77,
+     "RMSE": 0.63,
+     "bias": 0.61
+    }
+   }
+  },
+  "pilot bilinear | beta beyond 562 m = 1.60": {
+   "pilot_signature_tau_c_sigma": [
+    0.123,
+    0.312,
+    0.19
+   ],
+   "sigma_eq8": 0.0,
+   "Event_5": {
+    "excess": [
+     1.6,
+     0.76,
+     0.56
+    ],
+    "implied_tau": [
+     0.31,
+     0.15,
+     0.11
+    ],
+    "attention": {
+     "EF": 1.13,
+     "RMSE": 0.56,
+     "bias": -0.33
+    },
+    "constant bias": {
+     "EF": 1.57,
+     "RMSE": 0.8,
+     "bias": -0.66
+    },
+    "statistical maximum": {
+     "EF": 1.27,
+     "RMSE": 0.64,
+     "bias": -0.45
+    },
+    "W per delay": {
+     "EF": 2.14,
+     "RMSE": 1.07,
+     "bias": -0.97
+    },
+    "Eq. (8)": {
+     "EF": 1.22,
+     "RMSE": 0.61,
+     "bias": -0.41
+    }
+   },
+   "Event_6": {
+    "excess": [
+     1.25,
+     1.5,
+     1.31,
+     1.13,
+     1.1
+    ],
+    "implied_tau": [
+     0.18,
+     0.22,
+     0.19,
+     0.16,
+     0.16
+    ],
+    "attention": {
+     "EF": 1.49,
+     "RMSE": 0.44,
+     "bias": -0.41
+    },
+    "constant bias": {
+     "EF": 2.55,
+     "RMSE": 0.96,
+     "bias": -0.95
+    },
+    "statistical maximum": {
+     "EF": 1.88,
+     "RMSE": 0.66,
+     "bias": -0.64
+    },
+    "W per delay": {
+     "EF": 3.48,
+     "RMSE": 1.27,
+     "bias": -1.26
+    },
+    "Eq. (8)": {
+     "EF": 1.83,
+     "RMSE": 0.63,
+     "bias": -0.61
+    }
+   }
+  }
+ }
+}
